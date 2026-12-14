@@ -1,0 +1,36 @@
+{
+  "mois": "Décembre",
+  "soirees": [
+    {
+      "titre": "Super Java #2",
+      "date": "23 déc.",
+      "affiche": "/img/programmation/flyer-super-java-2.jpg",
+      "alt": "Affiche Super Java édition 2, 23 décembre, quartier du Hédas : super food, super sapes, super drinks, super DJ set",
+      "lien": "https://www.instagram.com/p/DgNe2UfIIET/"
+    },
+    {
+      "titre": "Hedas Street",
+      "date": "31 déc.",
+      "affiche": "/img/programmation/flyer-hedas-street.jpg",
+      "alt": "Affiche Hedas Street, 31 décembre : New Year au Durango, ambiance New York des années 80, costume vintage et cravate kitsch"
+    }
+  ],
+  "hors_les_murs": [
+    {
+      "nom": "Open Air",
+      "info": "Plein air"
+    },
+    {
+      "nom": "Terrasse de Jurançon",
+      "info": "Jurançon"
+    },
+    {
+      "nom": "Fête de la musique",
+      "info": "21 juin"
+    },
+    {
+      "nom": "Discodrome",
+      "info": "Disco"
+    }
+  ]
+}
